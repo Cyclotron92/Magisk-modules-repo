@@ -1,0 +1,6 @@
+{
+  "name": "Magisk-modules-repo",
+  "base_url": "https://cyclotron92.github.io/Magisk-modules-repo/",
+  "max_num": 3,
+  "enable_log": true
+}
