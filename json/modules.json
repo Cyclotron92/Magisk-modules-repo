@@ -9,7 +9,7 @@
   "description": null,
   "metadata": {
     "version": 1,
-    "timestamp": 1798521052.054292
+    "timestamp": 1798522166.973251
   },
   "modules": [
     {
@@ -28,7 +28,7 @@
       "note": {
         "color": "red",
         "title": "Security review pending",
-        "message": "Not independently verified. Release APK declares debuggable=true and is signed with an Android Debug certificate. Potential duplicate execution through service.sh and post-fs-data.sh requires further clarification. Release ZIP SHA-256 matches GitHub release metadata."
+        "message": "APK was intentionally rebuilt as a debug build for Android 16 compatibility (upstream PRs #50 and #51). debuggable=true and the Android Debug signing certificate are explained by this build choice, but signer identity and reproducible build provenance remain independently unverified. Both post-fs-data.sh and service.sh invoke loader.sh; a newer fork adds a duplicate-launch guard, so upstream duplicate-launch behavior still needs confirmation. Release ZIP SHA-256 matches GitHub release metadata."
       },
       "verified": false,
       "size": 2253060,
