@@ -27,7 +27,13 @@ jobs:
           set -eu
           mkdir -p _site
           cp index.html .nojekyll _site/
-          cp -R assets json modules _site/
+          cp -R json _site/
+          if [ -d assets ]; then
+            cp -R assets _site/
+          fi
+          if [ -d modules ]; then
+            cp -R modules _site/
+          fi
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
